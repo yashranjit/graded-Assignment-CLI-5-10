@@ -1,0 +1,9 @@
+john.doe@example.com
+invalid-email@.com
+jane_smith123@work.com
+john.doe@example.com
+user@domain
+alice.bob@company.com
+test@test.com
+jane_smith123@work.com
+bad@email@.com

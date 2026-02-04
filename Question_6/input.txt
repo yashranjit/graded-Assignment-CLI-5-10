@@ -1,0 +1,3 @@
+Unix is a powerful operating system.
+Linux is a Unix-like operating system.
+Shell scripting is powerful and useful.
